@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+    <?- include('../partials/head') -?>
+<body>
+    <?- include('../partials/header') -?>
+    <?- include('../partials/nav') -?>
+    
+    <div class="container text-center my-5 fade-in-up" style="animation-delay: 0.5s;">
+        <!-- ข้อ 5: ขนาดตัวอักษรใหญ่สุด fs-1 + แอนิเมชัน NeonPulse -->
+        <h1 class="fs-1 fw-bold my-4 neon-text"><?= pageData.title ?></h1>
+        <p class="text-muted mb-5">Welcome to Terminal Node. Everything is operational.</p>
+
+        <!-- ข้อ 8: เปลี่ยนสไลด์รูปภาพเป็นแบบ 'carousel-fade' ให้เปลี่ยนรูปแบบสมูทขึ้น -->
+        <div class="row justify-content-center">
+            <div class="col-md-9">
+                <div id="carouselExampleAutoplaying" class="carousel slide carousel-fade neon-border-anim rounded-4 overflow-hidden" data-bs-ride="carousel">
+                    <div class="carousel-inner" style="filter: brightness(0.7) contrast(1.1); height: 400px;">
+                        <!-- รูปที่ 1 -->
+                        <div class="carousel-item active" data-bs-interval="3000">
+                            <img src="https://picsum.photos/1200/500?random=11" class="d-block w-100 h-100 object-fit-cover" alt="Slide 1">
+                        </div>
+                        <!-- รูปที่ 2 -->
+                        <div class="carousel-item" data-bs-interval="3000">
+                            <img src="https://picsum.photos/1200/500?random=22" class="d-block w-100 h-100 object-fit-cover" alt="Slide 2">
+                        </div>
+                        <!-- รูปที่ 3 -->
+                        <div class="carousel-item" data-bs-interval="3000">
+                            <img src="https://picsum.photos/1200/500?random=33" class="d-block w-100 h-100 object-fit-cover" alt="Slide 3">
+                        </div>
+                    </div>
+                    <!-- ปุ่มเลื่อนซ้ายขวา -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <?- include('../partials/footer') -?>
+</body>
+</html>
